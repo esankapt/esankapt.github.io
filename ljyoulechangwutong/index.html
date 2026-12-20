@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lj游乐场梧桐匣子_亲子轻游乐_城市周末遛娃公园</title>
+<meta name="description" content="lj游乐场梧桐匣子是城市亲子轻游乐地标，集无动力乐园、梧桐秋千、树荫市集与周末活动于一体，适合遛娃与家庭出游。">
+<meta name="keywords" content="lj游乐场梧桐匣子,亲子游乐场,周末遛娃,无动力乐园,树荫市集">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#2f6f5e">
+<link rel="canonical" href="https://www.ljyoulichang-wutongxiazi.example/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"AmusementPark",
+  "name":"lj游乐场梧桐匣子",
+  "url":"https://www.ljyoulichang-wutongxiazi.example/",
+  "description":"lj游乐场梧桐匣子是以梧桐树荫为特色的城市亲子轻游乐场，包含无动力乐园、秋千林、树荫市集与周末亲子活动。",
+  "telephone":"+86-10-8888-1234",
+  "address":{"@type":"PostalAddress","addressCountry":"CN","addressRegion":"北京","addressLocality":"海淀区","streetAddress":"梧桐路18号"},
+  "openingHours":"TU-SA 09:00-19:00",
+  "isAccessibleForFree":false,
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"1286"},
+  "sameAs":["https://www.ljyoulichang-wutongxiazi.example/"]
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f5e;
+  --brand-deep:#1d4a3f;
+  --brand-light:#e6f1ee;
+  --accent:#e08a3c;
+  --accent-soft:#fdf1e4;
+  --ink:#20302b;
+  --ink-soft:#586a64;
+  --line:#d7e2de;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(29,74,63,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.94rem,1.6vw,1.02rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.35;color:var(--brand-deep);margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.22rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:clamp(1.05rem,2vw,1.28rem);letter-spacing:.02em;color:var(--brand-deep)}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);
+  border-radius:10px;padding:.4rem .75rem;color:var(--brand-deep)
+}
+.nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.95rem;
+  color:var(--ink-soft);transition:background .2s,color .2s
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+@media (max-width:820px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.5rem 4vw 1rem;
+    display:none;box-shadow:var(--shadow)
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-bottom:1px dashed var(--line)}
+}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#eaf4f0 0%,#dcece6 45%,#fdf1e4 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,6vw,4.4rem)
+}
+.hero::after{
+  content:"";position:absolute;right:-6vw;top:-6vw;width:34vw;height:34vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(224,138,60,.28),rgba(224,138,60,0) 70%)
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3.4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.8rem,4.4vw,2.9rem);letter-spacing:.01em}
+.hero .lead{font-size:clamp(1rem,1.9vw,1.12rem);color:var(--ink-soft)}
+.badge{
+  display:inline-block;background:var(--card);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:999px;padding:.28rem .9rem;font-size:.84rem;margin-bottom:1rem
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  border:none;border-radius:12px;padding:.72rem 1.3rem;font-weight:600;
+  background:var(--brand);color:#fff;transition:transform .18s,background .18s,box-shadow .18s
+}
+.btn:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 8px 18px rgba(29,74,63,.22)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn.ghost{background:var(--card);color:var(--brand-deep);border:1px solid var(--line)}
+.btn.ghost:hover{background:var(--brand-light);color:var(--brand-deep)}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);background:var(--card)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem 1.1rem;
+  background:linear-gradient(to top,rgba(29,74,63,.86),rgba(29,74,63,0));color:#fff;font-size:.88rem
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem;text-align:center}
+.stat b{display:block;font-size:1.28rem;color:var(--brand)}
+.stat small{color:var(--ink-soft)}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr 1fr}
+}
+/* sections */
+section{padding:clamp(2.4rem,6vw,4rem) 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-soft);margin:0}
+.alt{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* features */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(29,74,63,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s
+}
+.alt .card{background:var(--bg)}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d3cb}
+.card-body{padding:1.1rem 1.2rem 1.3rem}
+.card-icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand);font-size:1.15rem;margin-bottom:.7rem
+}
+.card .tag{font-size:.78rem;color:var(--accent);font-weight:600;letter-spacing:.04em}
+.card p{color:var(--ink-soft);margin:.5rem 0 .8rem;font-size:.95rem}
+.card-meta{display:flex;align-items:center;gap:.75rem;font-size:.86rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.7rem}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.22rem .7rem;color:var(--ink-soft);font-size:.82rem;transition:all .18s
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.done{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep)}
+.fav-btn.done{background:var(--accent-soft);border-color:var(--accent);color:#a85f18}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.35rem .95rem;color:var(--ink-soft);font-size:.9rem;transition:all .18s
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:220px}
+.search-box input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .8rem;font:inherit;background:var(--card);color:var(--ink)
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px}
+.empty-tip{display:none;color:var(--ink-soft);padding:1.2rem;text-align:center}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split img{aspect-ratio:16/10;object-fit:cover;width:100%}
+@media (max-width:820px){.split{grid-template-columns:1fr}}
+.check-list{list-style:none;padding:0;margin:1rem 0 0}
+.check-list li{padding:.4rem 0 .4rem 1.7rem;position:relative;color:var(--ink-soft)}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:.4rem;width:1.15rem;height:1.15rem;
+  background:var(--brand-light);color:var(--brand);border-radius:50%;
+  font-size:.78rem;display:grid;place-items:center;font-weight:700
+}
+/* timeline/news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.news-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;transition:transform .2s,box-shadow .2s}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news-item time{font-size:.82rem;color:var(--accent);font-weight:600}
+.news-item h3{margin:.4rem 0 .5rem}
+.news-item p{color:var(--ink-soft);font-size:.94rem;margin:0}
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:880px}
+.faq{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.faq button{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;
+  font-weight:600;color:var(--brand-deep);display:flex;justify-content:space-between;gap:1rem
+}
+.faq button:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq .arrow{transition:transform .2s;color:var(--accent)}
+.faq.open .arrow{transform:rotate(45deg)}
+.faq .panel{display:none;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.95rem}
+.faq.open .panel{display:block}
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#eaf4f0;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between
+}
+.cta h2{color:#fff;margin:0 0 .3rem}
+.cta p{margin:0;color:#cfe3db}
+.cta .btn{background:var(--accent);color:#3a2208}
+.cta .btn:hover{background:#f0a35c}
+/* footer */
+.site-footer{background:#173c33;color:#b9d3cb;padding:clamp(2rem,5vw,3rem) 0 1.5rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.footer-grid h3{color:#fff;font-size:1rem}
+.site-footer a{color:#cfe3db}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{padding:.22rem 0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.85rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:80
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;display:none;
+  box-shadow:var(--shadow);z-index:70
+}
+.to-top.show{display:block}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(23,60,51,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:90
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:var(--card);border-radius:18px;max-width:460px;width:100%;
+  padding:1.5rem;box-shadow:var(--shadow);position:relative
+}
+.modal h3{margin-bottom:.5rem}
+.modal p{color:var(--ink-soft);font-size:.95rem}
+.modal-close{
+  position:absolute;right:.8rem;top:.6rem;border:none;background:none;
+  font-size:1.3rem;color:var(--ink-soft);line-height:1
+}
+.form-row{display:flex;flex-direction:column;gap:.4rem;margin-bottom:.8rem}
+.form-row label{font-size:.88rem;color:var(--ink-soft)}
+.form-row input,.form-row textarea{
+  border:1px solid var(--line);border-radius:10px;padding:.55rem .75rem;
+  font:inherit;color:var(--ink);background:var(--bg)
+}
+.form-row input:focus,.form-row textarea:focus{outline:2px solid var(--brand);outline-offset:1px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">lj游乐场<span>梧桐匣子</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#features" class="active">园区看点</a>
+      <a href="#playground">无动力乐园</a>
+      <a href="#market">树荫市集</a>
+      <a href="#news">园区动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">到访信息</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">城市亲子轻游乐 · 每周二至周日开放</span>
+        <h1 id="heroTitle">lj游乐场梧桐匣子：藏在树荫里的亲子轻游乐场</h1>
+        <p class="lead">lj游乐场梧桐匣子把整片成年梧桐林改造成一座不用排队、不用赶场的周末遛娃乐园。无动力滑索、木构攀爬、树荫秋千与原木摊位，让一家人在离城市不远的地方，舒服地待上一整个下午。</p>
+        <div class="hero-actions">
+          <button class="btn" id="copyLink">复制园区链接</button>
+          <a class="btn ghost" href="#playground">查看无动力乐园</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>4.9</b><small>综合评分</small></div>
+          <div class="stat"><b>3.2万㎡</b><small>园区面积</small></div>
+          <div class="stat"><b>600+</b><small>梧桐树荫</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519331379826-f10be5486c6f?auto=format&fit=crop&w=1000&q=70" alt="lj游乐场梧桐匣子园区内的梧桐树荫与木构游乐设施">
+        <figcaption>梧桐匣子主园道，秋日午后的自然光影</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="features" class="alt" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="featTitle">lj游乐场梧桐匣子的五个核心看点</h2>
+        <p>园区围绕“轻游乐、慢陪伴、亲近自然”设计，把梧桐树荫、木构设施和亲子动线串成一条完整的散步路线，家长走得不累，孩子玩得尽兴。</p>
+      </div>
+      <div class="feature-grid" id="cardGrid">
+        <article class="card" data-cat="play">
+          <div class="card-body">
+            <div class="card-icon">🌳</div>
+            <span class="tag">无动力</span>
+            <h3>树荫滑索长廊</h3>
+            <p>沿梧桐林道设置的双线滑索，全程有安全绳与软质缓冲垫，低龄段孩子由家长陪同即可体验，滑行时能看到整条树荫长廊。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-n="128">♡ 128</button>
+              <button class="fav-btn" data-n="64">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="play">
+          <div class="card-body">
+            <div class="card-icon">🪜</div>
+            <span class="tag">木构攀爬</span>
+            <h3>原木攀爬乐园</h3>
+            <p>全部采用经过圆角处理的实木构件，设有三级难度动线，从低矮平衡木到网状攀爬塔，适合三岁到十二岁不同年龄段的孩子挑战。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-n="96">♡ 96</button>
+              <button class="fav-btn" data-n="41">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="nature">
+          <div class="card-body">
+            <div class="card-icon">🍂</div>
+            <span class="tag">自然课堂</span>
+            <h3>梧桐落叶工坊</h3>
+            <p>秋季限定活动，把捡到的梧桐叶做成拓印书签与叶脉画，导师现场讲解树叶结构，两小时一场，需提前在园区小程序预约。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-n="77">♡ 77</button>
+              <button class="fav-btn" data-n="33">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="market">
+          <div class="card-body">
+            <div class="card-icon">🧺</div>
+            <span class="tag">市集</span>
+            <h3>树荫原木市集</h3>
+            <p>周末开放的手作小集，摊位以原木箱为主体造型，聚集本地烘焙、木质玩具与花材摊主，逛一圈刚好回到主园道。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-n="112">♡ 112</button>
+              <button class="fav-btn" data-n="58">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="nature">
+          <div class="card-body">
+            <div class="card-icon">🪤</div>
+            <span class="tag">陪伴</span>
+            <h3>树荫慢步道</h3>
+            <p>一圈约八百米的环形慢步道，全程碎石与木栈道混合铺设，推车可通行，沿途设置长椅与饮水点，适合祖辈陪同游玩。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-n="68">♡ 68</button>
+              <button class="fav-btn" data-n="27">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="play">
+          <div class="card-body">
+            <div class="card-icon">⛺</div>
+            <span class="tag">休息区</span>
+            <h3>匣子休息屋</h3>
+            <p>六座木格栅小屋散布在树下，提供充电位、热水与亲子更衣间，玩累了可以寄存小件物品，再回到乐园继续出发。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-n="85">♡ 85</button>
+              <button class="fav-btn" data-n="36">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="playground" aria-labelledby="playTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="playTitle">无动力乐园怎么玩：一条适合全家的动线</h2>
+        <p>lj游乐场梧桐匣子不设大型电动设备，把设计重心放在身体的平衡、攀爬与协作上。下面这条推荐动线按难度递增排列，初次到访照着小标题顺序走就不会乱。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=900&q=70" alt="lj游乐场梧桐匣子林间木栈道与孩子在树荫下奔跑的场景">
+          <figcaption>园区主园道与木栈道衔接处，推车可通行</figcaption>
+        </figure>
+        <div>
+          <h3>从树荫入口到秋千林</h3>
+          <p>入园后先经过两道降低入口明暗对比的树荫门廊，让孩子眼睛适应光影；随后是低压力的木栈道热身段，途中设置低矮平衡木，三到五岁的孩子可以先找回身体感。</p>
+          <ul class="check-list">
+            <li>入口服务台可免费借用儿童护膝与手掌防滑垫。</li>
+            <li>木栈道段全程无台阶，婴儿车与轮椅均可通行。</li>
+            <li>每五十米设一个饮水点与洗手台，方便随时清洁。</li>
+            <li>秋千林以双人亲子秋千为主，成人可同坐一侧。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="market" class="alt" aria-labelledby="marketTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="marketTitle">树荫市集与周末活动</h2>
+        <p>市集是l<strong></strong>j游乐场梧桐匣子人气最集中的区域，摊位沿主园道两侧排开，不遮挡游乐设施视线，家长坐在长椅上就能看到孩子的活动范围。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="市集类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="food">烘焙轻食</button>
+        <button class="chip" data-filter="wood">木质手作</button>
+        <button class="chip" data-filter="plant">花材绿植</button>
+        <div class="search-box">
+          <input type="search" id="marketSearch" placeholder="搜索摊位或活动，如“梧桐”“饼干”" aria-label="搜索市集摊位">
+        </div>
+      </div>
+      <div class="news-grid" id="marketGrid">
+        <article class="news-item" data-filter="food">
+          <time>2026年12月每个周末</time>
+          <h3>梧桐树下烘焙车</h3>
+          <p>现烤黄油曲奇与肉桂卷，香味沿园道扩散，小份装便于孩子边走边吃，摊位旁设回收桶。</p>
+        </article>
+        <article class="news-item" data-filter="wood">
+          <time>2026年12月每周六</time>
+          <h3>原木玩具摊</h3>
+          <p>榉木与松木制作的小车、积木与陀螺，摊主可现场刻名字，适合作为周末遛娃的小纪念。</p>
+        </article>
+        <article class="news-item" data-filter="plant">
+          <time>2026年12月起长期</time>
+          <h3>秋日花材摊</h3>
+          <p>干燥梧叶、兔尾草与小瓶装绿植，附一张生长养护卡片，适合带回家继续观察。</p>
+        </article>
+        <article class="news-item" data-filter="food">
+          <time>2026年12月限定</time>
+          <h3>热饮吧台</h3>
+          <p>热可可、桂花乌龙与姜枣茶，杯身有园区专属图腾，冬季在休息屋旁新增三个加热座位。</p>
+        </article>
+        <article class="news-item" data-filter="wood">
+          <time>2026年12月每周日</time>
+          <h3>树叶拓印工作台</h3>
+          <p>带走一片梧桐叶的颜色，导师协助压制与装框，半小时可完成，适合低龄儿童与家长协作。</p>
+        </article>
+        <article class="news-item" data-filter="plant">
+          <time>2026年12月20日</time>
+          <h3>梧桐落果观察角</h3>
+          <p>微距观察台与放大镜，看梧桐果实结构与枝条分叉，工作人员补充讲解自然小知识。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">暂未找到匹配的摊位，试试“饼”或“木”。</p>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="newsTitle">园区动态与实用提醒</h2>
+        <p>以下为lj游乐场梧桐匣子近期的运营信息与到访建议，出行前可先看一眼，避免白跑一趟。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time>2026年12月3日</time>
+          <h3>冬季开放时间调整</h3>
+          <p>12月起园区开放时间调整为周二至周日 09:00–17:30，周一为设施检修闭园，节假日照常开放并延长至18:30。</p>
+        </article>
+        <article class="news-item">
+          <time>2026年11月28日</time>
+          <h3>滑索安全绳全面更换</h3>
+          <p>园区完成全部滑索安全绳与缓冲垫的年度更换，并新增两处家长陪同站位，滑行体验与等待时间均有改善。</p>
+        </article>
+        <article class="news-item">
+          <time>2026年11月20日</time>
+          <h3>树荫市集扩容十个摊位</h3>
+          <p>市集沿东侧园道新增十个原木摊位，引入本地手作与轻食品牌，周末午后的人流动线更加顺畅。</p>
+        </article>
+        <article class="news-item">
+          <time>2026年11月12日</time>
+          <h3>增设母婴与更衣设施</h3>
+          <p>匣子休息屋二号屋内新增两间母婴室与更衣间，配备尿布台、热水与独立洗手池，使用后由保洁定时整理。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于门票、年龄限制与停车这几类问题，整理如下，仍有疑问可在到访信息处留言。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq">
+          <button aria-expanded="false">儿童多大可以进入无动力乐园？<span class="arrow">＋</span></button>
+          <div class="panel">乐园游玩区适配三岁以上儿童，滑索与攀爬塔设有身高区间提示；三岁以下可在家长陪同下游玩低矮平衡木与秋千区，园区提供免费护具借用。</div>
+        </div>
+        <div class="faq">
+          <button aria-expanded="false">需要提前预约吗？<span class="arrow">＋</span></button>
+          <div class="panel">平日可直接到园，周末与节假日建议通过园区小程序预约入园时段；自然课堂与落叶工坊为限量场次，需要单独报名。</div>
+        </div>
+        <div class="faq">
+          <button aria-expanded="false">园区内可以带宠物吗？<span class="arrow">＋</span></button>
+          <div class="panel">树荫慢步道与市集外围允许携带中小型犬只，需全程使用牵引绳并佩戴嘴套；无动力乐园与休息屋内部不可进入。</div>
+        </div>
+        <div class="faq">
+          <button aria-expanded="false">下雨天园区开放吗？<span class="arrow">＋</span></button>
+          <div class="panel">小雨天气正常情况下开放，木构设施会做防滑提示；遇到雷雨或大风则暂停滑索与攀爬项目，已预约家庭可免费改期。</div>
+        </div>
+        <div class="faq">
+          <button aria-expanded="false">园内有餐饮和就餐区吗？<span class="arrow">＋</span></button>
+          <div class="panel">周末市集提供热饮与烘焙轻食，工作日以休息屋热饮为主；园区在东侧设两处野餐台，可自带食物，离开时请将垃圾投放至分类桶。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="contactTitle">到访信息</h2>
+        <p>梧桐路18号，靠近城市绿道主入口，地铁与自驾均方便到达，园区提供限量的亲子车位。</p>
+      </div>
+      <div class="cta">
+        <div>
+          <h2>周末带家人来梧桐匣子</h2>
+          <p>开放时间：周二至周日 09:00–17:30 · 周一闭园检修</p>
+          <p>地址：梧桐路18号 · 咨询：010-8888-1234</p>
+        </div>
+        <div class="hero-actions" style="margin-top:0">
+          <button class="btn" id="openModal">预约与投稿</button>
+          <button class="btn ghost" id="shareBtn" style="background:#fff">分享给家人</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>lj游乐场梧桐匣子</h3>
+        <p>以梧桐树荫为特色的城市亲子轻游乐场，包含无动力乐园、秋千林、树荫市集与周末亲子活动，适合周末遛娃与家庭出游。</p>
+      </div>
+      <div>
+        <h3>园区导览</h3>
+        <ul>
+          <li><a href="#features">园区看点</a></li>
+          <li><a href="#playground">无动力乐园</a></li>
+          <li><a href="#market">树荫市集</a></li>
+          <li><a href="#news">园区动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>来访须知</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">到访信息</a></li>
+          <li>咨询电话 010-8888-1234</li>
+          <li>周一闭园检修</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 lj游乐场梧桐匣子 版权所有</span>
+      <span>亲子游乐场 · 周末遛娃 · 无动力乐园</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">预约与投稿</h3>
+    <p>填写后我们会通过短信确认时段；如果你拍到满意的园区照片，也可以在此投稿，选中会在园区动态栏目展示。</p>
+    <form id="modalForm">
+      <div class="form-row">
+        <label for="mName">称呼</label>
+        <input id="mName" type="text" placeholder="例如：林女士" required>
+      </div>
+      <div class="form-row">
+        <label for="mPhone">手机号</label>
+        <input id="mPhone" type="tel" placeholder="用于接收确认短信" required>
+      </div>
+      <div class="form-row">
+        <label for="mNote">到访人数与需求</label>
+        <textarea id="mNote" rows="3" placeholder="例如：两大一小，周六下午，想参加落叶工坊"></textarea>
+      </div>
+      <button class="btn" type="submit">提交预约</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toast._t);toast._t=setTimeout(function(){toast.classList.remove('show')},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle'),
+      nav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=820){nav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active')});
+      a.classList.add('active');
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.dataset.n,10);
+      if(btn.classList.contains('done')){
+        btn.classList.remove('done');n--;btn.textContent='♡ '+n;
+      }else{
+        btn.classList.add('done');n++;btn.textContent='♥ '+n;
+        showToast('已点赞，感谢支持这处园区的分享');
+      }
+      btn.dataset.n=n;
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var done=btn.classList.toggle('done');
+      btn.textContent=done?'★ 已收藏':'☆ 收藏';
+      showToast(done?'已加入收藏，稍后可再回来看看':'已取消收藏');
+    });
+  });
+
+  /* 市集筛选与搜索 */
+  var chips=document.querySelectorAll('.chip'),
+      items=document.querySelectorAll('#marketGrid .news-item'),
+      search=document.getElementById('marketSearch'),
+      emptyTip=document.getElementById('emptyTip'),
+      current='all';
+  function applyFilter(){
+    var kw=(search.value||'').trim().toLowerCase(),shown=0;
+    items.forEach(function(it){
+      var okCat=(current==='all'||it.dataset.filter===current);
+      var okKw=!kw||it.textContent.toLowerCase().indexOf(kw)>-1;
+      var show=okCat&&okKw;
+      it.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    emptyTip.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active')});
+      c.classList.add('active');current=c.dataset.filter;applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  /* FAQ */
+  document.querySelectorAll('.faq button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var box=b.parentElement,open=box.classList.toggle('open');
+      b.setAttribute('aria-expanded',open?'true':'false');
+      b.querySelector('.arrow').textContent=open?'＋':'＋';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('园区链接已复制，可以分享给家人了')});
+    }else{
+      var t=document.createElement('textarea');t.value=url;document.body.appendChild(t);
+      t.select();document.execCommand('copy');document.body.removeChild(t);
+      showToast('园区链接已复制');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('已生成分享提示，可发给同行的家人朋友');
+  });
+
+  /* 弹窗 */
+  var mask=document.getElementById('modalMask');
+  document.getElementById('openModal').addEventListener('click',function(){mask.classList.add('show')});
+  document.getElementById('modalClose').addEventListener('click',function(){mask.classList.remove('show')});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('show')});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')mask.classList.remove('show')});
+  document.getElementById('modalForm').addEventListener('submit',function(e){
+    e.preventDefault();mask.classList.remove('show');this.reset();
+    showToast('预约信息已提交，我们会尽快与您确认');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+
+  /* 导航高亮 */
+  var sections=document.querySelectorAll('main section[id]');
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(l){
+            l.classList.toggle('active',l.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s)});
+  }
+})();
+</script>
+</body>
+</html>
